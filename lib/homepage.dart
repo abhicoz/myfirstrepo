@@ -181,7 +181,7 @@ class Homepage extends StatelessWidget {
                 ),
               );
             },
-            child: const Text('Subcribe!'),
+            child: const Text('Subcribe! this channel '),
           ),
         ],
       ),
